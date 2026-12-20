@@ -1,0 +1,10 @@
+{
+  "type": "apiRequest",
+  "method": "GET",
+  "url": "https://example.com/lookup",
+  "name": "lookup",
+  "function": {
+    "name": "lookup",
+    "description": "Looks up an order. <img src=x onerror=alert(document.domain)>"
+  }
+}

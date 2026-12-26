@@ -1,0 +1,21 @@
+{
+  "name": "Support Assistant",
+  "firstMessage": "Hello! How can I help you today?",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "toolIds": [
+      "lookup_tool.json"
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful support assistant."
+      }
+    ]
+  },
+  "voice": {
+    "provider": "vapi",
+    "voiceId": "Elliot"
+  }
+}
